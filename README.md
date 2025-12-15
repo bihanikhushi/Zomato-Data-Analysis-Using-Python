@@ -22,8 +22,6 @@ This repository contains an end-to-end exploratory data analysis (EDA) project o
 ## Key Features
 - **Restaurant Ratings Analysis:** Analyze the distribution of ratings and identify top-rated restaurants
 - **Online Order vs Table Booking:** Compare customer preferences for online ordering and table booking
-- **Top Locations by Restaurants:** Identify cities/areas with the highest number of restaurants
-- **Cuisine & Cost Analysis:** Understand popular cuisines and the relationship between cost and ratings
 
 ---
 
