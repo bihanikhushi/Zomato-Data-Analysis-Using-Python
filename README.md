@@ -1,5 +1,6 @@
 # Zomato Data Analysis Using Python
-**Internship Project | Amazon Sales Data Analysis**  
+<img width="318" height="159" alt="download" src="https://github.com/user-attachments/assets/1a9c6115-7ad4-4592-929d-9898838499fe" />
+
 
 This repository contains an end-to-end exploratory data analysis (EDA) project on the Zomato dataset, implemented in Python. The project focuses on data cleaning, analysis, and visualization to extract meaningful insights about restaurants, ratings, locations, and cuisines.
 
